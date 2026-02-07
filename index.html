@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- link -->
+         <link rel="stylesheet" href="./styles.css">
+         <title>ToDo App</title>
+    </head>
+    <body>
+        <div class="container">
+            <div class="container-status">
+                <div class="details">
+                    <h1>ToDo App</h1>
+                    <p>Keep it up!</p>
+                    <div class="progress-bar">
+                     <div class="progress">
+
+                     </div>
+                    </div>
+                </div>
+                <div class="number">
+                    <div id="number-task">0/0</div >
+                </div>
+            </div>
+            
+            <form action="#">
+                <input id="taskInput" type="text" placeholder="Write Your Task">
+                <button id="new-task" type="submit">+</button>
+                
+            </form>
+            <ul id="task-list">
+               
+            </ul>
+        </div>
+        <!-- js -->
+         <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+        <script src="./main.js"></script>
+    </body>
+</html>
